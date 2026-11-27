@@ -45,6 +45,8 @@ a { color: inherit; }
 h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.1; margin: 0; }
 .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 
+.notice { background: var(--accent); color: var(--accent-ink); font-size: 14px; text-align: center; }
+.notice .wrap { padding-block: 9px; }
 nav { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
 nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
 .brand { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -.01em; text-decoration: none; display: flex; align-items: center; gap: 10px; }
@@ -97,6 +99,7 @@ footer p { margin: 0; max-width: 70ch; }
 
 </head>
 <body>
+<div class="notice" role="status"><div class="wrap"><b>Under development.</b> TradersHub is being built and is not yet open to the public. This page is an early preview.</div></div>
 <nav>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="TradersHub home">
@@ -114,7 +117,7 @@ footer p { margin: 0; max-width: 70ch; }
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Trading workspace</span>
+      <span class="eyebrow">Trading workspace · Coming soon</span>
       <h1>Charts, practice and a journal in one place.</h1>
       <p class="lead">TradersHub gives retail traders a fast charting terminal, a paper-trading account to test ideas without risk, and a journal that shows what is working in their own trades.</p>
       <div class="cta">
@@ -187,7 +190,7 @@ footer p { margin: 0; max-width: 70ch; }
   <div class="wrap">
     <span class="eyebrow">Contact</span>
     <h2>Questions or partnership enquiries</h2>
-    <p class="sub">TradersHub, Tiruchirappalli, Tamil Nadu, India. Contact details will be listed here when the product opens to the public.</p>
+    <p class="sub">TradersHub, Tiruchirappalli, Tamil Nadu, India. The product is under development and not yet open to the public. Contact details will be listed here at launch.</p>
   </div>
 </section>
 
